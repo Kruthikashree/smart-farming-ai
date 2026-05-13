@@ -1,0 +1,112 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* MAIN SPLIT */
+.main {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT IMAGE */
+.image-section {
+    flex: 1;
+    position: relative;
+    background: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef') no-repeat center;
+    background-size: cover;
+}
+
+/* 🔥 COLOR OVERLAY (MATCH RIGHT SIDE) */
+.image-section::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(102,126,234,0.6), rgba(118,75,162,0.6));
+}
+
+/* OVERLAY TEXT */
+.overlay {
+    position: absolute;
+    bottom: 50px;
+    left: 40px;
+    color: white;
+    z-index: 2;
+}
+
+.overlay h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.overlay p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* RIGHT FORM */
+.form-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+
+    /* 🔥 PREMIUM EFFECT */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* HEADING */
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}

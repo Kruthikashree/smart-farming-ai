@@ -1,0 +1,106 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND */
+/* BODY FIX */
+body {
+    min-height: 100vh;
+    padding: 40px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;  /* 🔥 key change */
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* CONTAINER */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+
+    width: 90%;
+    max-width: 420px;   /* 🔥 prevents stretching */
+
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+h1 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.form-box input:focus {
+    border-color: #667eea;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* RESULT BOX */
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f4f6ff;
+    border-radius: 10px;
+
+    text-align: left;   /* 🔥 better readability */
+}
+
+.result-box p {
+    margin: 5px 0;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+    margin-top: 10px;
+    background: #28a745;
+}
+
+/* NAVIGATION */
+.nav {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #667eea;
+}
+html, body {
+    overflow-y: auto;
+}

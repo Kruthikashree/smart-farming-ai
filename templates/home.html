@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>👋 Welcome, {{ user }}</h1>
+
+        <p class="subtitle">
+            Ready to get smart farming insights?
+        </p>
+
+        <p class="question">
+            🌱 Do you want to analyze your farm conditions and get recommendations?
+        </p>
+
+        <div class="buttons">
+            <a href="/form"><button class="yes-btn">Yes, Continue</button></a>
+            <a href="/download_all"><button class="no-btn">No, View Reports</button></a>
+        </div>
+
+        <br>
+
+        <a href="/logout" class="logout">Logout</a>
+    </div>
+
+</div>
+
+</body>
+</html>

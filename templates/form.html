@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Farming</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='form.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- TITLE -->
+    <h1>🌱 Smart Farming Assistant</h1>
+    <p class="subtitle">Enter your farm details to get AI recommendations</p>
+
+    <!-- FORM -->
+    <form action="/predict" method="post" class="form-box">
+
+        <input type="number" name="N" placeholder="Nitrogen (0 - 140)" 
+               min="0" max="140" value="{{ form.N if form else '' }}" required>
+
+        <input type="number" name="temperature" placeholder="Temperature (10 - 45°C)" 
+               min="10" max="45" value="{{ form.temperature if form else '' }}" required>
+
+        <input type="number" name="ph" placeholder="pH (3 - 10)" 
+               step="0.1" min="3" max="10" value="{{ form.ph if form else '' }}" required>
+
+        <input type="number" name="rainfall" placeholder="Rainfall (20 - 300 mm)" 
+               min="20" max="300" value="{{ form.rainfall if form else '' }}" required>
+
+        <button type="submit">🚀 Predict</button>
+
+    </form>
+
+    <!-- RESULT -->
+    {% if result %}
+    <div class="result-box">
+        <h2>🌾 Result</h2>
+
+        <p><b>Crop:</b> {{ result.Crop }}</p>
+        <p><b>Irrigation:</b> {{ result.Irrigation }}</p>
+        <p><b>Fertilizer:</b> {{ result.Fertilizer }}</p>
+        <p><b>Disease Risk:</b> {{ result.Disease }}</p>
+
+        <a href="/download_pdf">
+            <button class="download-btn">📄 Download Report</button>
+        </a>
+    </div>
+    {% endif %}
+
+    <!-- NAV -->
+    <div class="nav">
+        <a href="/home">⬅ Back</a>
+        <a href="/logout">Logout</a>
+    </div>
+
+</div>
+
+</body>
+</html>

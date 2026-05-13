@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+
+<body>
+
+<div class="main">
+
+    <!-- LEFT SIDE IMAGE -->
+    <div class="image-section">
+        <div class="overlay">
+            <h1>🌱 Smart Farming</h1>
+            <p>AI Powered Agriculture Assistant</p>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE LOGIN -->
+    <div class="form-section">
+
+        <div class="login-box">
+            <h2>Login</h2>
+
+            <form action="/login" method="post">
+                <input name="username" placeholder="Enter your name" required>
+                <input type="password" name="password" placeholder="Password" required>
+
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
